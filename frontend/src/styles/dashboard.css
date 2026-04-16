@@ -1,0 +1,100 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+/* Header */
+.header {
+  background: #0f172a;
+  padding: 15px 30px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #38bdf8;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Main container */
+.container {
+  padding: 30px;
+}
+
+/* Input fields */
+.input {
+  width: 250px;
+  padding: 10px;
+  margin: 10px 10px 10px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: #fff;
+}
+
+.input::placeholder {
+  color: #94a3b8;
+}
+
+/* Button */
+.button {
+  padding: 10px 15px;
+  background: #38bdf8;
+  border: none;
+  color: #000;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #0ea5e9;
+}
+
+/* Task cards */
+.task-card {
+  background: #1e293b;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+  border-left: 4px solid #38bdf8;
+}
+
+.task-card h3 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+.task-card p {
+  margin: 5px 0 0;
+  color: #cbd5f5;
+}
+
+.task-card:hover {
+  transform: scale(1.02);
+  background: #334155;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background-color: #111827;
+  color: white;
+  font-size: 18px;
+}
+
+.logout-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: darkred;
+}
